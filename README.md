@@ -12,6 +12,7 @@ robot-maker 是一个分阶段的机器人动手学习项目。从组装、接�
 - `phase1-car/`：第一阶段的小车项目。
 - `phase1-car/docs/`：实验方案和搭建资料。采购清单、准备步骤和验收标准见[第一阶段实验方案](phase1-car/docs/phase1-car-lab-plan.md)。
 - [已完成的采购清单](phase1-car/docs/purchased-items.md)记录已购器材的型号、规格和数量。
+- [其他库存器件](phase1-car/docs/existing-parts.md)单独记录从现有物品中找到的模块、辨认依据和待确认的型号。
 - `AGENTS.md`：搭建、验证和贡献规则。见[仓库指南](AGENTS.md)。
 
 ## 开始动手
